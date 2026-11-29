@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pritul’s BioChem — HSC Chemistry Courses, Exam Batches & Private Tuition</title>
+<meta name="description" content="HSC Chemistry 1st & 2nd Paper courses, exam practice batches and private tuition in Bashundhara R/A, Dhaka and online, by Pritul Roy.">
+<meta property="og:title" content="Pritul’s BioChem — Chemistry Made Simple">
+<meta property="og:description" content="Concept-based HSC Chemistry courses, exam batches and private tuition.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/profile.assets/profile.jpg">
+<meta name="theme-color" content="#071318">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+ <div class="wrap bar">
+  <a class="logo" href="#home">Pritul’s <b>BioChem</b></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  <nav id="menu" aria-label="Main">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#courses">HSC Courses</a><a href="#exams">Exam Batches</a><a href="#tuition">Private Tuition</a><a href="#contact">Contact</a>
+   <a class="btn sm" href="#courses">Enroll Now</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-g">
+ <div>
+  <p class="eyebrow">Pritul Roy · Biochemistry &amp; Biotechnology Student | Chemistry Educator</p>
+  <h1>Chemistry Made Simple.<br><span class="g">Understanding Beyond Memorisation.</span></h1>
+  <p class="lead">Building strong concepts, confident problem-solving skills, and a deeper understanding of Chemistry.</p>
+  <div class="row"><a class="btn" href="#courses">Explore Chemistry Courses</a><a class="btn ghost" href="#tuition">Find a Private Tutor</a></div>
+ <div class="chips"><span>📍 Bashundhara R/A</span><span>💻 Online</span><span>⚗️ HSC Chemistry</span></div>
+ </div>
+ <div class="orb" aria-hidden="true"><div class="mol"><i></i><i></i><i></i><i></i><i></i></div><span>H₂O · CO₂ · C₆H₁₂O₆</span></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div class="photo"><img src="profile.jpg" alt="Pritul Roy, Chemistry educator" width="900" height="900" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'PR'}))"><span class="badge">Biochemistry &amp; Biotechnology Student<br><small>Chemistry Educator</small></span></div>
+ <div>
+  <p class="eyebrow">About</p><h2>Hi, I’m Pritul Roy.</h2>
+  <p>I’m a Biochemistry &amp; Biotechnology student with a genuine interest in Chemistry education. My approach is concept-first: when you understand why something happens, you don’t need to memorise it.</p>
+  <p>I focus on explaining difficult topics in simple language, so students can build real confidence in Chemistry — at their own pace, and without the fear.</p>
+  <a class="btn ghost" href="https://pritulroy.github.io/pritul-portfolio/" target="_blank" rel="noopener">To know more about me →</a>
+ </div>
+</div></section>
+
+<section id="courses" class="alt"><div class="wrap">
+ <p class="eyebrow">Complete Courses</p><h2>HSC Chemistry Courses</h2>
+ <p class="sub">Two separate courses, or save with the combo. Launch offer prices shown.</p>
+ <div class="grid" id="courseGrid"></div>
+</div></section>
+
+<section id="exams"><div class="wrap">
+ <p class="eyebrow">Exam Practice</p><h2>HSC Chemistry Exam Batches</h2>
+ <p class="sub">Exam-practice products — <b>not</b> the complete course. Join these to practise under exam conditions.</p>
+ <div class="grid" id="examGrid"></div>
+</div></section>
+
+<section id="tuition" class="alt"><div class="wrap two">
+ <div>
+  <p class="eyebrow">Private Tuition</p><h2>Learn one-to-one.</h2>
+  <ul class="ticks">
+   <li><b>Offline</b> — Bashundhara R/A and nearby residential areas, Dhaka</li>
+   <li><b>Online</b> — students from anywhere in Bangladesh</li>
+   <li><b>HSC</b> — Chemistry 1st Paper, 2nd Paper, or both</li>
+   <li><b>SSC</b> — Biology and Chemistry inquiry</li>
+   <li><b>O-Level / A-Level</b> — Chemistry inquiry</li>
+  </ul>
+  <p class="price-note">Contact for Tuition Details</p>
+  <p class="mut">Availability is limited, so I’ll reply personally to confirm whether I can take your request.</p>
+ </div>
+ <form class="card form" id="tForm" novalidate>
+  <h3>Private Tuition Inquiry</h3>
+  <label>Student Name *<input name="name" required maxlength="80" autocomplete="name"></label>
+  <label>Parent/Guardian Name<input name="parent" maxlength="80"></label>
+  <label>Student’s Phone Number *<input name="phone" type="tel" required pattern="[0-9+\s-]{10,16}" inputmode="tel"></label>
+  <div class="f2">
+   <label>Class / Level *<select name="level" required><option value="">Select</option><option>SSC</option><option>HSC</option><option>O-Level</option><option>A-Level</option></select></label>
+   <label>Subject *<select name="subject" required><option value="">Select level first</option></select></label>
+  </div>
+  <label id="paperL" hidden>Paper<select name="paper"><option>1st Paper</option><option>2nd Paper</option><option>Both Papers</option></select></label>
+  <label>Curriculum / Medium<input name="medium" placeholder="e.g. Bangla Medium, English Version, Edexcel, Cambridge" maxlength="60"></label>
+  <label>Preferred Tuition Mode *<select name="mode" required><option value="">Select</option><option>Offline</option><option>Online</option></select></label>
+  <label id="locL" hidden>Location (for offline)<input name="loc" maxlength="100" placeholder="e.g. Block-C, Bashundhara R/A"></label>
+  <label>Preferred Days and Time<input name="sched" maxlength="100"></label>
+  <label>Additional Message<textarea name="msg" rows="3" maxlength="400"></textarea></label>
+  <button class="btn" type="submit">Submit Inquiry</button>
+  <div class="send" id="tSend" hidden>
+   <p><b>Your message is ready.</b> Send it to me:</p>
+   <pre id="tPre"></pre>
+   <div class="row"><a class="btn wa" id="tWa" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="btn ghost" id="tMs">Messenger</button></div>
+   <p class="mut" id="tNote" role="status"></p>
+  </div>
+ </form>
+</div></section>
+
+<section id="faq"><div class="wrap narrow">
+ <p class="eyebrow">FAQ</p><h2>Common questions</h2>
+ <div id="faqList"></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+ <p class="eyebrow">Contact</p><h2>Talk to me directly</h2>
+ <div class="grid c3">
+  <a class="card lnk" href="https://wa.me/8801981993881" target="_blank" rel="noopener"><h3>WhatsApp</h3><p>+8801981993881</p></a>
+  <a class="card lnk" href="https://m.me/prituls.biochem" target="_blank" rel="noopener"><h3>Messenger</h3><p>m.me/prituls.biochem</p></a>
+  <a class="card lnk" href="https://www.facebook.com/prituls.biochem/" target="_blank" rel="noopener"><h3>Facebook Page</h3><p>Pritul’s BioChem</p></a>
+ </div>
+ <p class="mut" style="margin-top:18px">📍 Bashundhara Residential Area, Dhaka, Bangladesh</p>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+ <div><div class="logo">Pritul’s <b>BioChem</b></div><p class="mut">Making Chemistry Easier, One Concept at a Time.</p></div>
+ <div><b>Explore</b><a href="#about">About</a><a href="#courses">HSC Courses</a><a href="#exams">Exam Batches</a><a href="#faq">FAQ</a></div>
+ <div><b>Private Tuition</b><a href="#tuition">Offline · Bashundhara R/A</a><a href="#tuition">Online</a></div>
+ <div><b>Connect</b><a href="https://wa.me/8801981993881" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/prituls.biochem/" target="_blank" rel="noopener">Facebook</a></div>
+</div><p class="wrap mut copy">© <span id="yr"></span> Pritul’s BioChem. Your form details are never stored — they only go into the message you send.</p></footer>
+
+<a class="fab" href="https://wa.me/8801981993881" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+ <button class="x" id="dX" aria-label="Close">✕</button>
+ <h2 id="dTitle">Enroll</h2>
+ <div class="sum card" id="sum"></div>
+ <h3>1 · Pay manually</h3>
+ <p>Send Money to the number below using bKash or Nagad.</p>
+ <div class="pay">
+  <div class="num"><span>bKash</span><b id="bk"></b><button class="btn sm ghost" data-copy="bkash">Copy bKash Number</button></div>
+  <div class="num"><span>Nagad</span><b id="ng"></b><button class="btn sm ghost" data-copy="nagad">Copy Nagad Number</button></div>
+ </div>
+ <figure class="qr"><img id="qr" src="payment-qr.png" alt="Official Bangla payment QR code" width="260"><figcaption>Scan this official QR to pay.</figcaption></figure>
+ <p class="warn">Complete your payment first. Payments are verified manually by Pritul — nothing is confirmed automatically.</p>
+ <h3>2 · Enter your details</h3>
+ <form class="form" id="eForm" novalidate>
+  <label>Student’s Full Name *<input name="name" required maxlength="80" autocomplete="name"></label>
+  <label>Student’s WhatsApp Number *<input name="phone" type="tel" required pattern="[0-9+\s-]{10,16}" inputmode="tel"></label>
+  <div class="f2"><label>HSC Batch / Year *<input name="batch" required maxlength="20" placeholder="e.g. HSC 2027"></label>
+  <label>College (optional)<input name="college" maxlength="80"></label></div>
+  <label>Selected Course<input name="course" id="eCourse" readonly></label>
+  <div class="f2"><label>Payment Method *<select name="method" required><option value="">Select</option><option>bKash</option><option>Nagad</option></select></label>
+  <label>Transaction ID (recommended)<input name="trx" maxlength="30"></label></div>
+  <label>Last 3 Digits of Sender Number *<input name="last3" required pattern="[0-9]{3}" maxlength="3" inputmode="numeric"></label>
+  <p>After completing your payment, contact us through WhatsApp or Facebook Messenger and provide your payment details for verification.</p>
+  <div class="row"><button type="button" class="btn wa" id="eWa">Confirm via WhatsApp</button><button type="button" class="btn ghost" id="eMs">Confirm via Messenger</button></div>
+  <p class="mut" id="eNote" role="status"></p>
+  <p class="warn">Your enrollment will be confirmed after payment verification.</p>
+ </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
